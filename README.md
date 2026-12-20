@@ -1,2 +1,2 @@
 # C-Programming
-MSBTE Diploma in AIML - C Programming Practicals and Lab program 
+A collection of C programs, coding exercises, and practical implementations focused on mastering programming fundamentals.
